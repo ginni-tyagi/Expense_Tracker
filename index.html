@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+<div class="container">
+    <header>
+        <h1>
+            <i class="fa-solid fa-wallet"></i>
+            Expense Tracker Pro
+        </h1>
+        <button id="themeBtn">
+            🌙
+        </button>
+    </header>
+
+    <section class="summary">
+        <div class="card balance">
+            <h3>Total Balance</h3>
+            <h2 id="balance">₹0</h2>
+        </div>
+        <div class="card income">
+            <h3>Total Income</h3>
+            <h2 id="income">₹0</h2>
+        </div>
+        <div class="card expense">
+            <h3>Total Expense</h3>
+            <h2 id="expense">₹0</h2>
+        </div>
+    </section>
+
+    <section class="form-section">
+        <h2>Add Transaction</h2>
+        <form id="transactionForm">
+            <input
+            type="text"
+            id="description"
+            placeholder="Description"
+            required>
+
+            <input
+            type="number"
+            id="amount"
+            placeholder="Amount"
+            required>
+
+            <select id="category">
+                <option value="">Choose Category</option>
+                <option>Food</option>
+                <option>Shopping</option>
+                <option>Travel</option>
+                <option>Bills</option>
+                <option>Entertainment</option>
+                <option>Salary</option>
+                <option>Freelance</option>
+                <option>Other</option>
+            </select>
+
+            <select id="type">
+                <option value="">Choose Type</option>
+                <option>Income</option>
+                <option>Expense</option>
+            </select>
+
+            <input
+            type="date"
+            id="date"
+            required>
+
+            <button type="submit">
+                <i class="fa-solid fa-plus"></i>
+                Add Transaction
+            </button>
+        </form>
+    </section>
+
+    <!-- Search & Filter -->
+    <section class="filter">
+        <input
+        type="text"
+        id="search"
+        placeholder="Search transaction...">
+
+        <select id="filterCategory">
+            <option value="All">All Categories</option>
+            <option>Food</option>
+            <option>Shopping</option>
+            <option>Travel</option>
+            <option>Bills</option>
+            <option>Entertainment</option>
+            <option>Salary</option>
+            <option>Freelance</option>
+            <option>Other</option>
+        </select>
+
+        <select id="filterType">
+            <option value="All">All Types</option>
+            <option>Income</option>
+            <option>Expense</option>
+        </select>
+
+        <select id="sortDate">
+            <option value="newest">Newest First</option>
+            <option value="oldest">Oldest First</option>
+        </select>
+    </section>
+
+    <!-- History -->
+    <section class="history">
+        <h2>Transaction History</h2>
+        <div id="transactionList"</div>
+    </section>
+
+    <footer>
+        <button id="exportCSV">
+        <i class="fa-solid fa-file-csv"></i>
+              Export CSV
+        </button>
+
+        <button id="clearAll">
+            <i class="fa-solid fa-trash"></i>
+            Clear All Data
+        </button>
+    </footer>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
